@@ -6,21 +6,10 @@ To use the tools suite calculations you will need the contents of the bin folder
 
 Since these artifacts are published to npm, they can be grabbed in one of two ways:
 1. Add the script to your .html page using unpkg
-`
-<html>
-<script>
-  var Module = {
-    onRuntimeInitialized: function() {
-      estimateFLA();``
-    }
-  }
-</script>
-<script src=https://unpkg.com/amo-tools-suite@latest/bin/client.js></script>
-</html>
-`
 
+<br>
 
+![Screenshot 2024-09-06 at 8 44 40 AM](https://github.com/user-attachments/assets/a1018379-470a-4985-8e3d-fe031fe25d70)
 
-
-
+<br>
 2. `npm install amo-tools-suite` and then copy the files over to your project. This can be done manually or with a build script.
