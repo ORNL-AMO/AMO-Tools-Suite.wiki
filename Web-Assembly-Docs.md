@@ -1,1 +1,0 @@
-Welcome to the Web Assembly Docs for AMO-Tools-Suite.
