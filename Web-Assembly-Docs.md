@@ -12,4 +12,5 @@ Since these artifacts are published to npm, they can be grabbed in one of two wa
 ![Screenshot 2024-09-06 at 8 44 40 AM](https://github.com/user-attachments/assets/a1018379-470a-4985-8e3d-fe031fe25d70)
 
 <br>
-2. `npm install amo-tools-suite` and then copy the files over to your project. This can be done manually or with a build script.
+2. `npm install amo-tools-suite` 
+   - The files will then be in your node_modules folder
